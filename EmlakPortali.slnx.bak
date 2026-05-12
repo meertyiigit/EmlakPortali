@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EmlakPortali.Business/EmlakPortali.Business.csproj" />
+  <Project Path="EmlakPortali.Core/EmlakPortali.Core.csproj" />
+  <Project Path="EmlakPortali.DataAccess/EmlakPortali.DataAccess.csproj" />
+  <Project Path="EmlakPortali.UI/EmlakPortali.UI.csproj" />
+</Solution>
